@@ -110,6 +110,7 @@
 
 			<ItemGroup>
 				<PackageReference Include="Avalonia.Headless.XUnit" />
+				<PackageReference Include="ReactiveUI.Testing" />
 			</ItemGroup>
 		</When>
 		<When Condition="$(MSBuildProjectName.EndsWith('.Tests'))">

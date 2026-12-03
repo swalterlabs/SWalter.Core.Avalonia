@@ -22,6 +22,7 @@
     <PackageVersion Include="ReactiveUI" Version="28.0.0" />
     <PackageVersion Include="ReactiveUI.Avalonia" Version="12.1.9" />
     <PackageVersion Include="ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection" Version="12.1.9" />
+    <PackageVersion Include="ReactiveUI.Testing" Version="28.0.0" />
     <PackageVersion Include="TextMateSharp" Version="2.0.5" />
     <PackageVersion Include="TextMateSharp.Grammars" Version="2.0.5" />
     <PackageVersion Include="Tmds.DBus.Protocol" Version="0.95.2" />
