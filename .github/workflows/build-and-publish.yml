@@ -20,6 +20,7 @@ jobs:
       framework: net11.0
       projects-parent-directory: src/
       tests-parent-directory: tests/
+      additional-test-projects: '["SWalter.Core.Avalonia.AppBuilder.ReactiveUI.Tests", "SWalter.Core.Avalonia.AppBuilder.ReactiveUI.MicrosoftDependencyResolver.Tests"]'
       azure-artifacts-source: https://pkgs.dev.azure.com/evilbaschdi/_packaging/evilfeed/nuget/v3/index.json
       myget-source: https://www.myget.org/F/swalterlabs/api/v3/index.json
       enable-codeql: ${{ github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop' }}
