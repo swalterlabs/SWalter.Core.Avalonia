@@ -17,7 +17,7 @@ jobs:
     uses: swalterlabs/SWalter.BuildTemplates/.github/workflows/build-n-pack-multi-stage.yml@main
     with:
       projects: '["SWalter.Core.Avalonia", "SWalter.Testing.Avalonia"]'
-      framework: net10.0
+      framework: net11.0
       projects-parent-directory: src/
       tests-parent-directory: tests/
       azure-artifacts-source: https://pkgs.dev.azure.com/evilbaschdi/_packaging/evilfeed/nuget/v3/index.json

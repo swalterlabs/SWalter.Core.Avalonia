@@ -18,5 +18,7 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/SWalter.Core.Avalonia.Tests/SWalter.Core.Avalonia.Tests.csproj" />
+    <Project Path="tests/SWalter.Core.Avalonia.AppBuilder.ReactiveUI.Tests/SWalter.Core.Avalonia.AppBuilder.ReactiveUI.Tests.csproj" />
+    <Project Path="tests/SWalter.Core.Avalonia.AppBuilder.ReactiveUI.MicrosoftDependencyResolver.Tests/SWalter.Core.Avalonia.AppBuilder.ReactiveUI.MicrosoftDependencyResolver.Tests.csproj" />
   </Folder>
 </Solution>

@@ -69,6 +69,8 @@
 				<PackageReference Include="ReactiveUI" />
 				<PackageReference Include="ReactiveUI.Avalonia" />
 				<PackageReference Include="ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection" />
+				<!-- Temporary override: ReactiveUI.Avalonia 12.1.9's binding adapter is incompatible with ReactiveUI 28.1.0. -->
+				<PackageReference Include="ReactiveUI.Binding.Avalonia" />
 				<PackageReference Include="Tmds.DBus.Protocol" />
 				<PackageReference Include="Avalonia.AvaloniaEdit" />
 				<PackageReference Include="AvaloniaEdit.TextMate" />

@@ -1,12 +1,11 @@
 using Avalonia;
 using ReactiveUI.Builder;
-using ReactiveUI.Testing;
 using SWalter.Core.Avalonia.AppBuilderImplementations;
 
 namespace SWalter.Core.Avalonia.Tests;
 
 // ReSharper disable once InconsistentNaming
-public class AppBuilderImplementationToUseReactiveUITests : AppBuilderTestBase
+public class AppBuilderImplementationToUseReactiveUITests
 {
     [Theory, NSubstituteOmitAutoPropertiesTrueAutoData]
     public void Constructor_HasNullGuards(GuardClauseAssertion assertion)
@@ -42,16 +41,5 @@ public class AppBuilderImplementationToUseReactiveUITests : AppBuilderTestBase
         var result = sut.ValueFor(action);
 
         result.Should().NotBeNull();
-    }
-
-    [Fact]
-    public Task ValueFor_WithValidActions_CanSetupWithoutStarting()
-    {
-        return RunAppBuilderTestAsync(() =>
-                                      {
-                                          var sut = new AppBuilderImplementationToUseReactiveUI<TestApp>();
-
-                                          sut.ValueFor(_ => { }).SetupWithoutStarting();
-                                      });
     }
 }
