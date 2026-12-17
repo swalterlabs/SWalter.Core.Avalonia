@@ -1,44 +1,44 @@
 <Project>
-	<PropertyGroup>
-		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-		<CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
-	</PropertyGroup>
-	<!-- #region Project Libs -->
-	<ItemGroup>
-		<PackageVersion Include="Avalonia" Version="12.2.2" />
-		<PackageVersion Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
-		<PackageVersion Include="AvaloniaEdit.TextMate" Version="12.0.0" />
-		<PackageVersion Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
-		<PackageVersion Include="Avalonia.Desktop" Version="12.2.2" />
-		<PackageVersion Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
-		<PackageVersion Include="Avalonia.Fonts.Inter" Version="12.2.2" />
-		<PackageVersion Include="Avalonia.Headless" Version="12.2.2" />
-		<PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.2" />
-		<PackageVersion Include="Avalonia.Themes.Simple" Version="12.2.2" />
-		<PackageVersion Include="SWalter.Core" Version="2026.11.10.18" />
-		<PackageVersion Include="SWalter.Core.DependencyInjection" Version="2026.12.8.20" />
-		<PackageVersion Include="FluentAvaloniaUI" Version="3.1.0" />
-		<PackageVersion Include="Microsoft.Sbom.Targets" Version="4.1.13" />
-		<PackageVersion Include="ReactiveUI" Version="28.1.0" />
-		<PackageVersion Include="ReactiveUI.Avalonia" Version="12.1.9" />
-		<PackageVersion Include="ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection" Version="12.1.9" />
-		<PackageVersion Include="ReactiveUI.Binding.Avalonia" Version="12.2.0" />
-		<PackageVersion Include="ReactiveUI.Testing" Version="28.1.0" />
-		<PackageVersion Include="TextMateSharp" Version="3.0.1" />
-		<PackageVersion Include="TextMateSharp.Grammars" Version="3.0.1" />
-		<PackageVersion Include="Tmds.DBus.Protocol" Version="0.95.2" />
-	</ItemGroup>
-	<!-- #endregion Project Libs -->
-	<!-- #region Unit Test Libs -->
-	<ItemGroup>
-		<PackageVersion Include="SWalter.Testing" Version="2026.12.8.20" />
-		<PackageVersion Include="coverlet.collector" Version="10.1.1" />
-		<PackageVersion Include="AwesomeAssertions.Analyzers" Version="9.0.8" />
-		<PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
-		<PackageVersion Include="NSubstitute.Analyzers.CSharp" Version="1.0.17" />
-		<PackageVersion Include="xunit.v3" Version="4.0.4" />
-		<PackageVersion Include="xunit.analyzers" Version="2.4.0" />
-		<PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
-	</ItemGroup>
-	<!-- #endregion Unit Test Libs -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+  <!-- #region Project Libs -->
+  <ItemGroup>
+    <PackageVersion Include="Avalonia" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
+    <PackageVersion Include="AvaloniaEdit.TextMate" Version="12.0.0" />
+    <PackageVersion Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
+    <PackageVersion Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageVersion Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
+    <PackageVersion Include="Avalonia.Fonts.Inter" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Headless" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Themes.Simple" Version="12.2.2" />
+    <PackageVersion Include="SWalter.Core" Version="2026.11.10.18" />
+    <PackageVersion Include="SWalter.Core.DependencyInjection" Version="2026.12.8.20" />
+    <PackageVersion Include="FluentAvaloniaUI" Version="3.1.0" />
+    <PackageVersion Include="Microsoft.Sbom.Targets" Version="4.1.13" />
+    <PackageVersion Include="ReactiveUI" Version="28.1.0" />
+    <PackageVersion Include="ReactiveUI.Avalonia" Version="12.1.9" />
+    <PackageVersion Include="ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection" Version="12.1.9" />
+    <PackageVersion Include="ReactiveUI.Binding.Avalonia" Version="12.2.0" />
+    <PackageVersion Include="ReactiveUI.Testing" Version="28.1.0" />
+    <PackageVersion Include="TextMateSharp" Version="3.0.2" />
+    <PackageVersion Include="TextMateSharp.Grammars" Version="3.0.2" />
+    <PackageVersion Include="Tmds.DBus.Protocol" Version="0.95.2" />
+  </ItemGroup>
+  <!-- #endregion Project Libs -->
+  <!-- #region Unit Test Libs -->
+  <ItemGroup>
+    <PackageVersion Include="SWalter.Testing" Version="2026.12.8.20" />
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="AwesomeAssertions.Analyzers" Version="9.0.8" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="NSubstitute.Analyzers.CSharp" Version="1.0.17" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.analyzers" Version="2.4.0" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+  </ItemGroup>
+  <!-- #endregion Unit Test Libs -->
 </Project>
